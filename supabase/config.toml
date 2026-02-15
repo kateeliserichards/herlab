@@ -1,0 +1,3 @@
+# Stripe webhook must be publicly accessible (no JWT)
+[functions.stripe-webhook]
+verify_jwt = false
